@@ -1,0 +1,1 @@
+# Aquí irá la configuración para conectarte a tu base de datos PostgreSQL usando SQLAlchemy.
